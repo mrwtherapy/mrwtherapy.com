@@ -4,7 +4,14 @@
   /* Google Analytics 4. It loads only on mrwtherapy.com, so previews and test addresses never count as visits.
      Each page load is a page view. Clicks on the appointment link and the email link, and the contact form
      button, are sent as events. No form text is ever sent. GTM_ID is optional and off. */
-  var GA_ID = 'G-MJHLC7WJ0B';
+  var GA_IDS = {
+    home: 'G-HNQ75TL78P',
+    specialties: 'G-K4VKB33KJ9',
+    emdr: 'G-WSYBNYHY3G',
+    insurance: 'G-MBC5V4GVGZ',
+    contact: 'G-9VGJETL682'
+  };
+  var GA_ID = GA_IDS[document.body.getAttribute('data-view')] || '';
   var GTM_ID = '';
   var live = /(^|\.)mrwtherapy\.com$/.test(location.hostname);
   window.dataLayer = window.dataLayer || [];
