@@ -12,7 +12,7 @@
     contact: 'G-9VGJETL682'
   };
   var GA_ID = GA_IDS[document.body.getAttribute('data-view')] || '';
-  var GTM_ID = 'GTM-PHTJ58KB';
+  var GTM_ID = 'GTM-PKSFWGGW';
   var live = /(^|\.)mrwtherapy\.com$/.test(location.hostname);
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
