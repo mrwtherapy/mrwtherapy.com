@@ -3,7 +3,7 @@
 
   /* Google Analytics 4. It loads only on mrwtherapy.com, so previews and test addresses never count as visits.
      Each page load is a page view. Clicks on the appointment link and the email link, and the contact form
-     button, are sent as events. No form text is ever sent. GTM_ID is optional and off. */
+     button, are sent as events. No form text is ever sent. GTM_ID loads the Tag Manager container; events are also pushed to the dataLayer for it. */
   var GA_IDS = {
     home: 'G-HNQ75TL78P',
     specialties: 'G-K4VKB33KJ9',
@@ -12,7 +12,7 @@
     contact: 'G-9VGJETL682'
   };
   var GA_ID = GA_IDS[document.body.getAttribute('data-view')] || '';
-  var GTM_ID = '';
+  var GTM_ID = 'GTM-PHTJ58KB';
   var live = /(^|\.)mrwtherapy\.com$/.test(location.hostname);
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
@@ -23,10 +23,15 @@
     gtag('config', GA_ID);
   }
   if (live && GTM_ID) {
+    window.dataLayer.push({ page_key: document.body.getAttribute('data-view') });
     window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
     loadTag('https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(GTM_ID));
   }
-  function track(name, params) { if (live && GA_ID) gtag('event', name, params || {}); }
+  function track(name, params) {
+    if (!live) return;
+    if (GA_ID) gtag('event', name, params || {});
+    if (GTM_ID) { var o = { event: name }; for (var k in (params || {})) o[k] = params[k]; window.dataLayer.push(o); }
+  }
 
   var wide = window.matchMedia('(min-width:900px)');
   var menu = document.getElementById('menu');
