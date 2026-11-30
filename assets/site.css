@@ -346,4 +346,13 @@ img{max-width:100%;height:auto}
 .s-party{--img:url(img/party.webp)}
 .s-collage{--img:url(img/collage.webp)}
 .s-wave{--img:url(img/wave.webp)}
-.s-burnout{--img:url(img/burnout.webp)}
+.s-burnout{--img:url(img/nurse.webp)}
+@media (min-width:900px){.s-burnout::before{background-position:0 0,50% 35%}}
+@media (max-width:899.98px){.s-burnout{min-height:125svh}}
+
+/* six header links on narrower desktop windows */
+@media (min-width:900px) and (max-width:1199.98px){
+  .nav{column-gap:12px}
+  .links a{padding:calc(var(--u)*.8) 9px;font-size:14px}
+  .nav .cta{white-space:nowrap;padding:0 16px;font-size:14px}
+}
