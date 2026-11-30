@@ -356,3 +356,14 @@ img{max-width:100%;height:auto}
   .links a{padding:calc(var(--u)*.8) 9px;font-size:14px}
   .nav .cta{white-space:nowrap;padding:0 16px;font-size:14px}
 }
+
+/* evidence based practice page */
+.ebp-page .lbl{display:block;font-weight:800;letter-spacing:.09em;text-transform:uppercase;font-size:.78em;opacity:.8;margin:1.1em 0 .35em}
+@media (min-width:900px){
+  .ebp-page{--cardh:max(calc(var(--u)*36),540px);padding-top:calc(var(--u)*3);padding-bottom:calc(var(--u)*1)}
+  .ebp-page h2{font-size:calc(var(--u)*2.6)}
+  .ebp-page .sub{margin-bottom:calc(var(--u)*2)}
+}
+@media (max-width:899.98px){
+  .ebp-page h2{padding-top:32px}
+}
