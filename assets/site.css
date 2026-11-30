@@ -309,6 +309,7 @@ img{max-width:100%;height:auto}
   .sec h2{font-size:calc(var(--u)*2.6)}
   .sec .lead{max-width:42em;margin:.8em auto 0;font-size:var(--fs-lead)}
   .how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(var(--u)*1.4);width:min(100%,calc(var(--u)*88));margin:calc(var(--u)*2) auto 0}
+  .how.two{grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,calc(var(--u)*62))}
   .tile{padding:calc(var(--u)*2.2) calc(var(--u)*2);border-radius:calc(var(--u)*2)}
   .tile h3{font-size:calc(var(--u)*1.9);margin-bottom:.5em}
   .expect{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(var(--u)*1.2);width:min(100%,calc(var(--u)*88));margin:calc(var(--u)*2) auto 0}
