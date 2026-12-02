@@ -386,3 +386,6 @@ img{max-width:100%;height:auto}
 @media (max-width:899.98px){
   .ebp-page h2{padding-top:32px}
 }
+
+.head-gif{border:1px solid rgba(255,255,255,.35)}
+@media (min-width:900px){.head-gif{height:auto;width:100%;max-width:calc(var(--u)*36)}}
