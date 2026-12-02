@@ -1,14 +1,15 @@
 (function () {
   var EMAIL = 'mike@mrwtherapy.com';
 
-  /* Google Analytics 4. It loads only on mrwtherapy.com, so previews and test addresses never count as visits.
+  /* Google Analytics 4. It loads only on mrwtherapy.com and the GitHub Pages address that the domain redirects to
+     (mrwtherapy.github.io), so previews and test addresses never count as visits.
      Each page load is a page view. Clicks on the appointment link and the email link, and the contact form
      button, are sent as events. No form text is ever sent. GTM_ID loads the Tag Manager container; events are also pushed to the dataLayer for it. */
   /* One measurement ID for every page, so a visit that spans pages counts as one visit and
      new users, sources and conversions add up across the whole site. */
-  var GA_ID = 'G-HNQ75TL78P';
+  var GA_ID = 'G-34WV07EQ7F';
   var GTM_ID = 'GTM-PKSFWGGW';
-  var live = /(^|\.)mrwtherapy\.com$/.test(location.hostname);
+  var live = /(^|\.)mrwtherapy\.com$/.test(location.hostname) || location.hostname === 'mrwtherapy.github.io';
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
   function loadTag(src) { var g = document.createElement('script'); g.async = true; g.src = src; document.head.appendChild(g); }
