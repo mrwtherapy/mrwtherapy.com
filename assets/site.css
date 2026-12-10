@@ -9,7 +9,7 @@
   --pad:calc(var(--u)*5);
   --fs:max(16px,calc(var(--u)*1.15));
   --fs-lead:max(18px,calc(var(--u)*1.5));
-  --cardh:max(calc(var(--u)*33),450px);
+  --cardh:max(calc(var(--u)*37),450px);
   --logo:url(img/logo.png);
   color-scheme:dark;
 }
@@ -389,3 +389,12 @@ img{max-width:100%;height:auto}
 
 .head-gif{border:1px solid rgba(255,255,255,.35)}
 @media (min-width:900px){.head-gif{height:auto;width:100%;max-width:calc(var(--u)*36)}}
+
+/* about and faq pages */
+.more-link a{font-weight:700;text-underline-offset:.2em}
+.more-faq a,.sec .lead a{font-weight:700;text-underline-offset:.2em}
+@media (min-width:900px){
+  .about-page .portrait{justify-self:center;max-width:calc(var(--u)*34)}
+  .about-page .copy h2{font-size:calc(var(--u)*3.2)}
+  .about-page .copy p{max-width:32em}
+}
